@@ -1,0 +1,3 @@
+SELECT *
+	FROM empleados
+	WHERE salario BETWEEN 4000 AND 500;

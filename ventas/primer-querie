@@ -1,0 +1,12 @@
+SELECT
+    v.fecha_venta,
+    v.cantidad,
+    v.precio_unitario,
+    v.total,
+    v.descuento,
+    v.metodo_pago,
+    e.nombre,
+    e.apellido
+    FROM public.ventas AS v
+    INNER JOIN empleados AS e
+        ON v.empleado_id = e.id;

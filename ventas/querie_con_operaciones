@@ -1,0 +1,9 @@
+SELECT
+    e.nombre,
+    e.apellido
+    SUM(v.total) AS total_vendido
+FROM public.ventas AS v
+INNER JOIN empleados AS e
+        ON v.empleado_id = e.id
+GROUP BY e.nombre, e.apellido
+ORDER BY total_vendido DESC;
